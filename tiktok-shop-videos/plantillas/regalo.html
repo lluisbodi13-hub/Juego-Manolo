@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Plantilla regalo</title>
+<style>
+@font-face{font-family:F;src:url(../fonts/fredoka-latin-700-normal.woff2) format("woff2");font-weight:700}
+@font-face{font-family:F;src:url(../fonts/fredoka-latin-600-normal.woff2) format("woff2");font-weight:600}
+html,body{margin:0;width:540px;height:960px;overflow:hidden;background:#000}
+#stage{position:relative;width:540px;height:960px;overflow:hidden;font-family:F,sans-serif}
+.scene{position:absolute;inset:0;opacity:0;display:none;overflow:hidden}
+.abs{position:absolute}
+.c{transform-origin:50% 50%}
+.txt{position:absolute;left:24px;right:24px;text-align:center;font-weight:700;font-size:48px;line-height:1.14;color:#2B1B3D;letter-spacing:-.5px}
+.txt.light{color:#fff;text-shadow:0 3px 0 rgba(0,0,0,.25)}
+.line{display:block}
+.w{display:inline-block;margin:0 .1em;opacity:0}
+.hl{color:#fff;background:#E8436B;padding:0 .2em;border-radius:.22em}
+.light .hl{color:#2B1B3D;background:#FFC93C;text-shadow:none}
+.blob{position:absolute;border-radius:50%;filter:blur(2px)}
+.q{position:absolute;font-weight:700;font-size:92px;color:#E8436B}
+.card{position:absolute;width:210px;height:250px;background:#fff;border-radius:28px;box-shadow:0 10px 0 rgba(43,27,61,.12)}
+.card .lbl{position:absolute;left:0;right:0;bottom:18px;text-align:center;font-weight:600;font-size:28px;color:#2B1B3D}
+.small{position:absolute;left:30px;right:30px;text-align:center;font-weight:600;font-size:28px;color:#2B1B3D;opacity:.75}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- 1 · Gancho -->
+  <section class="scene" id="s1" style="background:#FFD9E2">
+    <div class="blob" style="width:420px;height:420px;left:-140px;top:560px;background:#FFC2D1"></div>
+    <div class="blob" style="width:300px;height:300px;left:330px;top:-60px;background:#FFE6EC"></div>
+    <div class="txt" id="t1" style="top:150px"></div>
+    <div class="abs c" id="mom1" style="left:160px;top:430px;width:220px;height:260px"></div>
+    <div class="q c" id="q1" style="left:70px;top:420px">?</div>
+    <div class="q c" id="q2" style="left:405px;top:390px;color:#7B5CD6">?</div>
+    <div class="q c" id="q3" style="left:420px;top:560px;font-size:64px">?</div>
+  </section>
+
+  <!-- 2 · Descartes -->
+  <section class="scene" id="s2" style="background:#FFF1D6">
+    <div class="blob" style="width:380px;height:380px;left:260px;top:620px;background:#FFE3AE"></div>
+    <div class="txt" id="t2" style="top:150px"></div>
+    <div class="card c" id="cardA" style="left:40px;top:430px">
+      <svg class="abs" style="left:25px;top:20px" width="160" height="160" viewBox="0 0 160 160">
+        <rect x="14" y="30" width="132" height="104" rx="18" fill="#7A3E2E"/>
+        <rect x="24" y="40" width="112" height="84" rx="12" fill="#5C2C20"/>
+        <g fill="#C98B5B"><circle cx="48" cy="64" r="13"/><circle cx="80" cy="64" r="13"/><circle cx="112" cy="64" r="13"/><circle cx="48" cy="100" r="13"/><circle cx="80" cy="100" r="13"/><circle cx="112" cy="100" r="13"/></g>
+        <rect x="72" y="22" width="16" height="120" fill="#E8436B" opacity=".9"/>
+        <path d="M80 30 Q58 8 52 26 Q60 38 80 30 Q102 8 108 26 Q100 38 80 30Z" fill="#E8436B"/>
+      </svg>
+      <div class="lbl" id="lblA"></div>
+    </div>
+    <div class="card c" id="cardB" style="left:290px;top:430px">
+      <svg class="abs" style="left:25px;top:20px" width="160" height="160" viewBox="0 0 160 160">
+        <path d="M50 22 L30 30 L8 62 L32 78 L42 64 L42 146 L118 146 L118 64 L128 78 L152 62 L130 30 L110 22 Q80 44 50 22Z" fill="#A9C8F5"/>
+        <g stroke="#7FA6E6" stroke-width="9"><line x1="42" y1="74" x2="118" y2="74"/><line x1="42" y1="100" x2="118" y2="100"/><line x1="42" y1="126" x2="118" y2="126"/></g>
+        <path d="M50 22 Q80 44 110 22" fill="none" stroke="#fff" stroke-width="6"/>
+        <g fill="#fff"><circle cx="80" cy="62" r="4"/><circle cx="80" cy="88" r="4"/><circle cx="80" cy="114" r="4"/></g>
+      </svg>
+      <div class="lbl" id="lblB"></div>
+    </div>
+    <svg class="abs c" id="xA" style="left:55px;top:440px" width="180" height="180" viewBox="0 0 180 180"><g stroke="#E63946" stroke-width="22" stroke-linecap="round"><line x1="30" y1="30" x2="150" y2="150"/><line x1="150" y1="30" x2="30" y2="150"/></g></svg>
+    <svg class="abs c" id="xB" style="left:305px;top:440px" width="180" height="180" viewBox="0 0 180 180"><g stroke="#E63946" stroke-width="22" stroke-linecap="round"><line x1="30" y1="30" x2="150" y2="150"/><line x1="150" y1="30" x2="30" y2="150"/></g></svg>
+    <div class="txt" id="t2b" style="top:735px;font-size:44px"></div>
+  </section>
+
+  <!-- 3 · Producto -->
+  <section class="scene" id="s3" style="background:radial-gradient(circle at 50% 55%,#3B2F7A 0%,#1E1740 70%)">
+    <div id="stars3"></div>
+    <div class="txt light" id="t3" style="top:130px"></div>
+    <svg class="abs c" id="rays" style="left:20px;top:290px" width="500" height="500" viewBox="-250 -250 500 500">
+      <defs><radialGradient id="rg"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".9"/><stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/></radialGradient></defs>
+      <g id="rayg" fill="#FFE9A8" opacity=".35"></g>
+      <circle r="190" fill="url(#rg)"/>
+    </svg>
+    <div class="abs c" id="lamp" style="left:120px;top:330px;width:300px;height:360px">
+      <svg width="300" height="360" viewBox="0 0 300 360">
+        <defs>
+          <radialGradient id="moon" cx="40%" cy="35%"><stop offset="0" stop-color="#FFFBEA"/><stop offset=".7" stop-color="#FBE3A0"/><stop offset="1" stop-color="#EBC46A"/></radialGradient>
+          <clipPath id="mc"><circle cx="150" cy="140" r="125"/></clipPath>
+        </defs>
+        <circle cx="150" cy="140" r="125" fill="url(#moon)"/>
+        <g clip-path="url(#mc)" fill="#E2B85E" opacity=".45">
+          <circle cx="70" cy="80" r="16"/><circle cx="230" cy="190" r="22"/><circle cx="205" cy="70" r="10"/><circle cx="90" cy="215" r="12"/>
+        </g>
+        <!-- foto dentro de la luna -->
+        <g opacity=".85">
+          <rect x="92" y="88" width="116" height="110" rx="16" fill="#F7D98B"/>
+          <circle cx="128" cy="128" r="17" fill="#B8863B"/><path d="M104 198 Q104 156 128 154 Q152 156 152 198Z" fill="#B8863B"/>
+          <circle cx="170" cy="138" r="13" fill="#9C6F2C"/><path d="M152 198 Q152 164 170 162 Q190 164 190 198Z" fill="#9C6F2C"/>
+          <path d="M147 108 q-6 -8 -12 -2 q-6 6 12 18 q18 -12 12 -18 q-6 -6 -12 2z" fill="#E8436B" opacity=".8"/>
+        </g>
+        <!-- peana -->
+        <path d="M95 262 L205 262 L222 300 Q150 316 78 300Z" fill="#B97A4A"/>
+        <ellipse cx="150" cy="300" rx="72" ry="12" fill="#8E5A33"/>
+        <rect x="140" y="250" width="20" height="18" fill="#8E5A33"/>
+      </svg>
+    </div>
+    <div class="abs c" id="gift" style="left:150px;top:520px;width:240px;height:240px">
+      <svg width="240" height="240" viewBox="0 0 240 240">
+        <rect x="30" y="100" width="180" height="130" rx="14" fill="#E63946"/>
+        <rect x="108" y="100" width="24" height="130" fill="#FFC93C"/>
+      </svg>
+    </div>
+    <div class="abs c" id="lid" style="left:150px;top:520px;width:240px;height:240px">
+      <svg width="240" height="240" viewBox="0 0 240 240">
+        <rect x="18" y="72" width="204" height="40" rx="12" fill="#C92F3B"/>
+        <rect x="108" y="72" width="24" height="40" fill="#FFC93C"/>
+        <path d="M120 72 Q82 20 70 52 Q80 76 120 72 Q158 20 170 52 Q160 76 120 72Z" fill="#FFC93C"/>
+      </svg>
+    </div>
+    <div class="txt light" id="t3b" style="top:770px;font-size:34px;font-weight:600"></div>
+  </section>
+
+  <!-- 4 · Emoción -->
+  <section class="scene" id="s4" style="background:#FFD9E2">
+    <div class="blob" style="width:460px;height:460px;left:40px;top:360px;background:#FFC2D1"></div>
+    <div class="txt" id="t4" style="top:150px"></div>
+    <div id="hearts"></div>
+    <div class="abs c" id="mom4" style="left:125px;top:420px;width:290px;height:343px"></div>
+  </section>
+
+  <!-- 5 · Llamada a la acción -->
+  <section class="scene" id="s5" style="background:#FFF1E6">
+    <div class="blob" style="width:420px;height:420px;left:60px;top:380px;background:#FFE0CC"></div>
+    <div class="txt" id="t5" style="top:170px"></div>
+    <div class="abs c" id="cart" style="left:170px;top:420px;width:200px;height:200px">
+      <svg width="200" height="200" viewBox="0 0 200 200">
+        <rect width="200" height="200" rx="46" fill="#FF6B1A"/>
+        <path d="M44 62 L64 62 L80 124 L146 124 L160 80 L72 80" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="86" cy="148" r="11" fill="#fff"/><circle cx="140" cy="148" r="11" fill="#fff"/>
+      </svg>
+    </div>
+    <svg class="abs c" id="arrow" style="left:220px;top:660px" width="100" height="120" viewBox="0 0 100 120">
+      <path d="M50 8 L50 92 M18 62 L50 98 L82 62" fill="none" stroke="#2B1B3D" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div class="small" id="t5b" style="top:600px;display:none"></div>
+  </section>
+</div>
+
+<script>
+const C = window.CONFIG || {
+  hook:["¿No sabes qué","regalarle a tu *madre*?"],
+  descartes:["¿Bombones?","¿Pijama?"], remate:"Otra vez no...",
+  producto:["Una lámpara *luna*","con vuestra foto"], productoDetalle:"Se enciende y aparece tu recuerdo",
+  emocion:["Cuando la encienda...","*lagrimita* asegurada"],
+  cta:["Lo tienes en el","*carrito naranja*"]
+};
+
+// ---------- utilidades ----------
+const $ = id => document.getElementById(id);
+const clamp = (v,a=0,b=1) => Math.min(b,Math.max(a,v));
+const P = (t,a,d) => clamp((t-a)/d);
+const outCubic = p => 1-Math.pow(1-p,3);
+const outBack = p => { const c=1.9; return 1+(c+1)*Math.pow(p-1,3)+c*Math.pow(p-1,2); };
+const inCubic = p => p*p*p;
+const tf = (el,s) => { el.style.transform = s; };
+
+function buildText(el, lines){
+  let inHL=false;
+  el.innerHTML = lines.map(line => '<span class="line">' + line.split(' ').map(tok => {
+    let s=tok;
+    if(s.startsWith('*')){ s=s.slice(1); inHL=true; }
+    const hl=inHL; const e=s.indexOf('*');
+    if(e>=0){ s=s.slice(0,e)+s.slice(e+1); inHL=false; }
+    return `<span class="w${hl?' hl':''}">${s}</span>`;
+  }).join('') + '</span>').join('');
+}
+function animWords(el, t, start, step=0.13){
+  el.querySelectorAll('.w').forEach((w,i)=>{
+    const p = P(t, start+i*step, 0.28);
+    w.style.opacity = p;
+    tf(w, `translateY(${(1-outCubic(p))*24}px) scale(${0.55+0.45*outBack(p)})`);
+  });
+}
+function popIn(el, t, start, dur=0.45, extra=''){
+  const p=P(t,start,dur);
+  el.style.opacity = clamp(p*3);
+  tf(el, `scale(${outBack(p)}) ${extra}`);
+}
+
+function momSVG(happy){
+  const eyes = happy
+    ? '<path d="M78 110 Q88 98 98 110 M122 110 Q132 98 142 110" fill="none" stroke="#2B1B3D" stroke-width="6" stroke-linecap="round"/>'
+    : '<circle cx="88" cy="108" r="7" fill="#2B1B3D"/><circle cx="132" cy="108" r="7" fill="#2B1B3D"/><circle cx="90" cy="105" r="2.2" fill="#fff"/><circle cx="134" cy="105" r="2.2" fill="#fff"/>';
+  const mouth = happy
+    ? '<path d="M92 130 Q110 156 128 130Z" fill="#B5304F"/>'
+    : '<path d="M97 133 Q110 142 123 133" fill="none" stroke="#2B1B3D" stroke-width="5" stroke-linecap="round"/>';
+  const brows = happy ? '' : '<path d="M78 90 Q88 84 98 89 M122 89 Q132 84 142 90" fill="none" stroke="#6B3E2E" stroke-width="5" stroke-linecap="round"/>';
+  const tear = happy ? '<path id="tear" d="M148 116 Q141 128 148 133 Q155 128 148 116Z" fill="#8FD3FF"/>' : '';
+  return `<svg width="100%" height="100%" viewBox="0 0 220 260">
+    <path d="M28 260 Q30 176 110 172 Q190 176 192 260Z" fill="#7B5CD6"/>
+    <path d="M84 176 Q110 204 136 176" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+    <rect x="96" y="150" width="28" height="32" rx="10" fill="#EDB592"/>
+    <circle cx="110" cy="36" r="27" fill="#6B3E2E"/>
+    <ellipse cx="110" cy="102" rx="66" ry="72" fill="#6B3E2E"/>
+    <ellipse cx="110" cy="110" rx="52" ry="58" fill="#F6C9A8"/>
+    <path d="M57 104 Q60 48 110 46 Q160 48 163 104 Q142 70 110 72 Q80 74 57 104Z" fill="#6B3E2E"/>
+    <circle cx="57" cy="124" r="6" fill="#FFC93C"/><circle cx="163" cy="124" r="6" fill="#FFC93C"/>
+    <circle cx="78" cy="127" r="11" fill="#F59BAA" opacity=".7"/><circle cx="142" cy="127" r="11" fill="#F59BAA" opacity=".7"/>
+    ${brows}${eyes}${mouth}${tear}
+  </svg>`;
+}
+const HEART = c => `<svg width="100%" height="100%" viewBox="0 0 40 36"><path d="M20 34 C6 24 0 16 0 10 A10 10 0 0 1 20 6 A10 10 0 0 1 40 10 C40 16 34 24 20 34Z" fill="${c}"/></svg>`;
+const STAR = `<svg width="100%" height="100%" viewBox="0 0 40 40"><path d="M20 0 Q23 17 40 20 Q23 23 20 40 Q17 23 0 20 Q17 17 20 0Z" fill="#FFE9A8"/></svg>`;
+
+// ---------- montaje ----------
+buildText($('t1'), C.hook);
+buildText($('t2'), [C.descartes.join(' ')]);
+buildText($('t2b'), [C.remate]);
+$('lblA').textContent = C.descartes[0].replace(/[¿?]/g,'');
+$('lblB').textContent = C.descartes[1].replace(/[¿?]/g,'');
+buildText($('t3'), C.producto);
+buildText($('t3b'), [C.productoDetalle || '']);
+buildText($('t4'), C.emocion);
+buildText($('t5'), C.cta);
+$('mom1').innerHTML = momSVG(false);
+$('mom4').innerHTML = momSVG(true);
+
+const rayg=$('rayg'); let rs='';
+for(let i=0;i<14;i++){ const a=i*Math.PI*2/14; const a1=a-0.09,a2=a+0.09;
+  rs+=`<path d="M0 0 L${Math.cos(a1)*250} ${Math.sin(a1)*250} L${Math.cos(a2)*250} ${Math.sin(a2)*250}Z"/>`; }
+rayg.innerHTML=rs;
+
+const STARPOS=[[60,300],[460,260],[90,640],[450,690],[40,860],[480,880],[250,250],[380,330],[150,760]];
+$('stars3').innerHTML = STARPOS.map((p,i)=>`<div class="abs c st" style="left:${p[0]}px;top:${p[1]}px;width:${18+(i%3)*8}px;height:${18+(i%3)*8}px">${STAR}</div>`).join('');
+const HCOL=['#E8436B','#FF7A9C','#7B5CD6','#FF6B1A'];
+const HEARTS=[...Array(9)].map((_,i)=>({x:60+((i*137)%420), d:0.2+(i*0.29)%1.6, s:30+(i*13)%30, c:HCOL[i%4]}));
+$('hearts').innerHTML = HEARTS.map(h=>`<div class="abs c hh" style="left:${h.x}px;top:0;width:${h.s}px;height:${h.s}px">${HEART(h.c)}</div>`).join('');
+
+// ---------- escenas (segundos) ----------
+const S = [
+  {el:$('s1'), a:0,    b:3.2,  fn:scene1},
+  {el:$('s2'), a:3.2,  b:6.8,  fn:scene2},
+  {el:$('s3'), a:6.8,  b:11.4, fn:scene3},
+  {el:$('s4'), a:11.4, b:14.0, fn:scene4},
+  {el:$('s5'), a:14.0, b:16.5, fn:scene5},
+];
+window.DURACION = 16.5;
+
+function scene1(t){
+  animWords($('t1'), t, 0.05, 0.12);
+  const p=P(t,0.1,0.55);
+  $('mom1').style.opacity=clamp(p*3);
+  tf($('mom1'), `translateY(${Math.sin(t*3)*5}px) scale(${outBack(p)}) rotate(${Math.sin(t*2.2)*3}deg)`);
+  [['q1',0.7],['q2',0.95],['q3',1.2]].forEach(([id,s],i)=>popIn($(id),t,s,0.4,`rotate(${Math.sin(t*3+i*2)*14}deg) translateY(${Math.sin(t*2.5+i)*8}px)`));
+}
+function scene2(t){
+  animWords($('t2'), t, 0.05, 0.25);
+  popIn($('cardA'), t, 0.15, 0.45, `rotate(-4deg)`);
+  popIn($('cardB'), t, 0.55, 0.45, `rotate(4deg)`);
+  [['xA',1.3],['xB',1.6]].forEach(([id,s])=>{
+    const p=P(t,s,0.25); $(id).style.opacity=p; tf($(id),`scale(${2.2-1.2*outCubic(p)})`);
+  });
+  animWords($('t2b'), t, 2.0, 0.14);
+}
+function scene3(t){
+  animWords($('t3'), t, 1.4, 0.13);
+  document.querySelectorAll('#s3 .st').forEach((s,i)=>{
+    const tw=0.5+0.5*Math.sin(t*4+i*1.7); s.style.opacity=0.25+0.75*tw; tf(s,`scale(${0.6+0.5*tw}) rotate(${t*40+i*20}deg)`);
+  });
+  // caja entra y tiembla
+  const pin=P(t,0,0.4), open=0.9;
+  const shake = t<open ? Math.sin(t*40)*4*P(t,0.4,0.3) : 0;
+  const pf=P(t,open+0.35,0.6);
+  $('gift').style.opacity = 1-pf;
+  tf($('gift'), `translateY(${(1-outBack(pin))*300 + outCubic(pf)*260}px) rotate(${shake}deg)`);
+  const pl=P(t,open,0.55);
+  $('lid').style.opacity = 1-P(t,open+0.3,0.3);
+  tf($('lid'), `translateY(${(1-outBack(pin))*300 - outCubic(pl)*420}px) rotate(${shake + outCubic(pl)*-35}deg)`);
+  // rayos y lámpara
+  const pr=P(t,open,0.5);
+  $('rays').style.opacity = outCubic(pr);
+  tf($('rays'), `scale(${0.3+0.9*outCubic(pr)}) rotate(${t*18}deg)`);
+  const pm=P(t,open+0.05,0.8);
+  $('lamp').style.opacity = clamp(pm*2.5);
+  tf($('lamp'), `translateY(${(1-outBack(pm))*170 + Math.sin(t*2.4)*6}px) scale(${0.35+0.65*outBack(pm)})`);
+  animWords($('t3b'), t, 2.6, 0.09);
+}
+function scene4(t){
+  animWords($('t4'), t, 0.05, 0.13);
+  const p=P(t,0.05,0.5);
+  $('mom4').style.opacity=clamp(p*3);
+  tf($('mom4'), `scale(${outBack(p)*(1+Math.sin(t*5)*0.015)}) rotate(${Math.sin(t*3)*2.5}deg)`);
+  const tear=document.getElementById('tear');
+  if(tear){ const pt=((t-0.8)%1.4+1.4)%1.4/1.4; tear.style.opacity = t<0.8?0:(1-pt); tear.setAttribute('transform',`translate(0 ${pt*30})`); }
+  document.querySelectorAll('#hearts .hh').forEach((h,i)=>{
+    const H=HEARTS[i]; const life=((t-H.d)%2.2+2.2)%2.2/2.2;
+    const on=t>H.d;
+    h.style.opacity = on ? Math.sin(life*Math.PI) : 0;
+    tf(h, `translate(${Math.sin(life*6+i)*18}px, ${900-life*620}px) scale(${0.6+life*0.6})`);
+  });
+}
+function scene5(t){
+  animWords($('t5'), t, 0.05, 0.13);
+  const p=P(t,0.35,0.5);
+  $('cart').style.opacity=clamp(p*3);
+  tf($('cart'), `scale(${outBack(p)*(1+0.06*Math.sin(t*7))}) rotate(${Math.sin(t*5)*4}deg)`);
+  const pa=P(t,0.8,0.3);
+  $('arrow').style.opacity=pa;
+  tf($('arrow'), `translateY(${Math.abs(Math.sin(t*6))*28}px)`);
+}
+
+function seek(t){
+  S.forEach((s,i)=>{
+    const last = i===S.length-1;
+    const visible = t>=s.a && (last || t < S[i+1].a + 0.22);
+    s.el.style.display = visible ? 'block' : 'none';
+    if(!visible) return;
+    s.el.style.opacity = i===0 ? 1 : P(t,s.a,0.22);
+    s.el.style.zIndex = i;
+    s.fn(t-s.a);
+  });
+}
+window.seek = seek;
+
+// Vista previa en navegador: ?play
+if(location.search.includes('play')){ const t0=performance.now(); (function loop(){ seek(((performance.now()-t0)/1000)%window.DURACION); requestAnimationFrame(loop); })(); }
+else seek(0);
+</script>
+</body>
+</html>

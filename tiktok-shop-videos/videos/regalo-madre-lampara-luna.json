@@ -1,0 +1,13 @@
+{
+  "plantilla": "regalo",
+  "hook": ["¿No sabes qué", "regalarle a tu *madre*?"],
+  "descartes": ["¿Bombones?", "¿Pijama?"],
+  "remate": "Otra vez no...",
+  "producto": ["Una lámpara *luna*", "con vuestra foto"],
+  "productoDetalle": "Se enciende y aparece vuestro recuerdo",
+  "emocion": ["Cuando la encienda...", "*lagrimita* asegurada"],
+  "cta": ["Lo tienes en el", "*carrito naranja*"],
+  "descripcion": "El regalo de Navidad que va a hacer llorar a tu madre (de las buenas) 🌙🎁",
+  "hashtags": ["#regalosnavidad", "#regaloparamama", "#ideasderegalo", "#tiktokshop", "#lamparaluna", "#navidad"],
+  "voz": "¿No sabes qué regalarle a tu madre? ¿Bombones? ¿Un pijama? Otra vez no. Mira esto: una lámpara luna con vuestra foto dentro. Cuando la encienda... lagrimita asegurada. La tienes en el carrito naranja."
+}
