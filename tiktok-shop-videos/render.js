@@ -35,8 +35,10 @@ function tiempos(escenas, audio) {
   const t = [0]; let acc = 0;
   for (let k = 0; k < lens.length - 1; k++) {
     acc += lens[k]; const est = D * acc / total;
-    const cand = sil.filter(s => s.mid > t[k] + 0.8 && Math.abs(s.mid - est) < 1.6 && s.mid < D - 0.5)
-                    .sort((x, y) => Math.abs(x.mid - est) - Math.abs(y.mid - est))[0];
+    // Entre frases la pausa es más larga que dentro de una frase: se premian las pausas largas.
+    const nota = s => Math.abs(s.mid - est) - 4 * (s.b - s.a);
+    const cand = sil.filter(s => s.mid > t[k] + 0.8 && Math.abs(s.mid - est) < 2.0 && s.mid < D - 0.5)
+                    .sort((x, y) => nota(x) - nota(y))[0];
     t.push(cand ? cand.b - 0.08 : Math.max(est, t[k] + 0.8));
   }
   t.push(D + 0.6);
