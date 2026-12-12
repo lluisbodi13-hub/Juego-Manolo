@@ -1,13 +1,18 @@
 {
-  "plantilla": "regalo",
-  "hook": ["¿No sabes qué", "regalarle a tu *madre*?"],
-  "descartes": ["¿Bombones?", "¿Pijama?"],
-  "remate": "Otra vez no...",
-  "producto": ["Una lámpara *luna*", "con vuestra foto"],
-  "productoDetalle": "Se enciende y aparece vuestro recuerdo",
-  "emocion": ["Cuando la encienda...", "*lagrimita* asegurada"],
-  "cta": ["Lo tienes en el", "*carrito naranja*"],
+  "plantilla": "historia",
+  "audio": "../audio/regalo-madre-lampara-luna.mp3",
+  "musica": "",
+  "volumenMusica": 0.12,
+  "escenas": [
+    {"tipo": "mama-duda", "voz": "Cada Navidad le regalas lo mismo a tu madre...", "texto": "Cada Navidad le regalas lo mismo a tu *madre*..."},
+    {"tipo": "descartes", "items": ["bombones", "colonia", "pijama"], "voz": "Bombones. Colonia. Otro pijama.", "texto": "Bombones. Colonia. Otro *pijama*."},
+    {"tipo": "mama-bocadillo", "bocadillo": "«Ay, hijo, no hacía falta...»", "voz": "Y ella sonríe y te dice: ay, hijo, no hacía falta.", "texto": "Y ella sonríe y te dice..."},
+    {"tipo": "nieve", "voz": "Pero este año puede ser diferente.", "texto": "Pero este año puede ser *diferente*."},
+    {"tipo": "regalo", "voz": "Una lámpara luna... con vuestra foto dentro.", "texto": "Una lámpara *luna* con vuestra foto dentro"},
+    {"tipo": "enciende", "voz": "Apaga la luz, la enciende... y aparece aquel recuerdo.", "texto": "Apaga la luz, la enciende... y aparece *aquel recuerdo*"},
+    {"tipo": "emocion", "voz": "Y ese momento no se le va a olvidar nunca.", "texto": "Ese momento no se le va a *olvidar nunca*"},
+    {"tipo": "cta", "voz": "La tienes aquí abajo, en el carrito naranja.", "texto": "La tienes en el *carrito naranja*"}
+  ],
   "descripcion": "El regalo de Navidad que va a hacer llorar a tu madre (de las buenas) 🌙🎁",
-  "hashtags": ["#regalosnavidad", "#regaloparamama", "#ideasderegalo", "#tiktokshop", "#lamparaluna", "#navidad"],
-  "voz": "¿No sabes qué regalarle a tu madre? ¿Bombones? ¿Un pijama? Otra vez no. Mira esto: una lámpara luna con vuestra foto dentro. Cuando la encienda... lagrimita asegurada. La tienes en el carrito naranja."
+  "hashtags": ["#regalosnavidad", "#regaloparamama", "#ideasderegalo", "#tiktokshop", "#lamparaluna", "#navidad"]
 }
